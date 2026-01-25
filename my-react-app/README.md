@@ -38,7 +38,7 @@ npm run dev
 ```
 
 
-foobar.singularize('phenomena')
+
 ```
 
 ## Contributing
